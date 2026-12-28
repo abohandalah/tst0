@@ -1,1 +1,1 @@
-- [any](workspace_structure.txt)
+- [any](any.txt)
