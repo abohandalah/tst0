@@ -1,3 +1,13 @@
 # Test 01
 ## !!!
 ### hi
+~~~
+ros2_workspace/
+├── config
+│   └── setup_notes.txt
+├── logs
+├── README.md
+└── src
+
+4 directories, 2 files
+~~~
